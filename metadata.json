@@ -1,0 +1,8 @@
+{
+  "name": "Cross-Cultural YouTube Video Popularity Analysis",
+  "description": "Interactive data analytics dashboard exploring trending YouTube videos across India, Russia, and the UK, featuring engagement correlations, category distributions, title length impact, and sentiment insights.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "permissions": []
+}
